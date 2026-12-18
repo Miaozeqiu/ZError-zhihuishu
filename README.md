@@ -8,4 +8,4 @@
 
 ## 发布
 
-提交到 `main` 后，GitHub Actions 运行 `node scripts/validate.mjs` 校验文档、图标和图谱。通过后将完整的静态网站包发布到 `release` 分支，提交信息记录源码版本。此站点没有运行包。
+推送到 `main` 后，GitHub Actions 校验成功才会将完整网站包发布到 [GitHub Releases](https://github.com/Miaozeqiu/ZError-zhihuishu/releases)。[下载最新版 experience.json](https://github.com/Miaozeqiu/ZError-zhihuishu/releases/latest/download/experience.json)。附件的 `revision` 是源提交 SHA。PR 只校验，失败时保留上一版。本地运行 `node scripts/validate.mjs` 和 `node scripts/stage-release.mjs` 预览静态包。
