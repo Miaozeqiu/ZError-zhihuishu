@@ -8,4 +8,4 @@
 
 ## 发布
 
-推送到 `main` 后，GitHub Actions 校验成功才会将完整网站包发布到 [GitHub Releases](https://github.com/Miaozeqiu/ZError-zhihuishu/releases)。[下载最新版 experience.json](https://github.com/Miaozeqiu/ZError-zhihuishu/releases/latest/download/experience.json)。附件的 `revision` 是源提交 SHA。PR 只校验，失败时保留上一版。本地运行 `node scripts/validate.mjs` 和 `node scripts/stage-release.mjs` 预览静态包。
+推送到 `main` 后，GitHub Actions 校验成功才会将完整网站包发布到 [GitHub Releases](https://github.com/Miaozeqiu/ZError-zhihuishu/releases)。[下载最新版 experience.json](https://github.com/Miaozeqiu/ZError-zhihuishu/releases/latest/download/experience.json)。附件的 `revision` 是源提交 SHA。`release.json` 记录版本、源提交、文件大小和 SHA-256，供匿名 API 限流时校验下载。PR 只校验，失败时保留上一版。本地运行 `node scripts/validate.mjs` 和 `node scripts/stage-release.mjs` 预览静态包。
